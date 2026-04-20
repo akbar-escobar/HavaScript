@@ -1,0 +1,3 @@
+data x = 20204567+1
+data biji = "haii nama saya"
+say x
